@@ -219,9 +219,7 @@ hl.config({
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("tmux setenv -g HYPRLAND_INSTANCE_SIGNATURE \"$HYPRLAND_INSTANCE_SIGNATURE\"")
-end)
-
-hl.on("config.reloaded", function()
     hl.exec_cmd("/home/$USER/opt/Waybar-cava/build/waybar")
 end)
+
 
